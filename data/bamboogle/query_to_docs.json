@@ -1,0 +1,2414 @@
+{
+  "query_0_tool_0": {
+    "question_id": 0,
+    "retrieved_ids": [
+      "5003947",
+      "11877666",
+      "11877665",
+      "10408096",
+      "1055479"
+    ],
+    "query_content": "Citibank founding year",
+    "tool_call_index": 0
+  },
+  "query_0_tool_1": {
+    "question_id": 0,
+    "retrieved_ids": [
+      "9181333",
+      "9439588",
+      "10875829",
+      "9689844",
+      "6989741"
+    ],
+    "query_content": "U.S. president in 1812",
+    "tool_call_index": 1
+  },
+  "query_1_tool_0": {
+    "question_id": 1,
+    "retrieved_ids": [
+      "5559506",
+      "10857713",
+      "9476232",
+      "3962019",
+      "4768899"
+    ],
+    "query_content": "first spacecraft to approach uranus",
+    "tool_call_index": 0
+  },
+  "query_1_tool_1": {
+    "question_id": 1,
+    "retrieved_ids": [
+      "4817985",
+      "4817981",
+      "10855325",
+      "4829564",
+      "12013362"
+    ],
+    "query_content": "Which rocket launched Voyager 2 spacecraft",
+    "tool_call_index": 1
+  },
+  "query_3_tool_0": {
+    "question_id": 3,
+    "retrieved_ids": [
+      "10796094",
+      "9869636",
+      "10931923",
+      "5296669",
+      "1058608"
+    ],
+    "query_content": "most populous city in the United States",
+    "tool_call_index": 0
+  },
+  "query_3_tool_1": {
+    "question_id": 3,
+    "retrieved_ids": [
+      "11093411",
+      "4152033",
+      "1458601",
+      "8229215",
+      "5325028"
+    ],
+    "query_content": "first African American mayor of New York City",
+    "tool_call_index": 1
+  },
+  "query_4_tool_0": {
+    "question_id": 4,
+    "retrieved_ids": [
+      "8724646",
+      "998199",
+      "6422885",
+      "4824836",
+      "10695645"
+    ],
+    "query_content": "Who was the last king of the House of Hanover and when did he die?",
+    "tool_call_index": 0
+  },
+  "query_5_tool_0": {
+    "question_id": 5,
+    "retrieved_ids": [
+      "10809890",
+      "4769631",
+      "9158501",
+      "4783740",
+      "6885646"
+    ],
+    "query_content": "When did the president who established the two-term limit precedent take office",
+    "tool_call_index": 0
+  },
+  "query_5_tool_1": {
+    "question_id": 5,
+    "retrieved_ids": [
+      "10472142",
+      "7691079",
+      "7600318",
+      "10202140",
+      "10440434"
+    ],
+    "query_content": "When did George Washington first become president",
+    "tool_call_index": 1
+  },
+  "query_6_tool_0": {
+    "question_id": 6,
+    "retrieved_ids": [
+      "4820076",
+      "4903015",
+      "10809890",
+      "9912559",
+      "4820199"
+    ],
+    "query_content": "Which U.S. president established the two-term precedent before the 22nd Amendment?",
+    "tool_call_index": 0
+  },
+  "query_7_tool_0": {
+    "question_id": 7,
+    "retrieved_ids": [
+      "4990078",
+      "11895595",
+      "6477328",
+      "2591166",
+      "10666305"
+    ],
+    "query_content": "second most powerful earthquake ever recorded by magnitude",
+    "tool_call_index": 0
+  },
+  "query_8_tool_0": {
+    "question_id": 8,
+    "retrieved_ids": [
+      "4228910",
+      "10927468",
+      "8215468",
+      "1818773",
+      "6494721"
+    ],
+    "query_content": "can celiac patients eat camel meat",
+    "tool_call_index": 0
+  },
+  "query_9_tool_0": {
+    "question_id": 9,
+    "retrieved_ids": [
+      "8382321",
+      "5434340",
+      "5796075",
+      "3287065",
+      "4790107"
+    ],
+    "query_content": "Who is the author of On the Origin of Species?",
+    "tool_call_index": 0
+  },
+  "query_9_tool_1": {
+    "question_id": 9,
+    "retrieved_ids": [
+      "11402289",
+      "4790112",
+      "8327482",
+      "11435802",
+      "7806880"
+    ],
+    "query_content": "What was the last book written by Charles Darwin?",
+    "tool_call_index": 1
+  },
+  "query_10_tool_0": {
+    "question_id": 10,
+    "retrieved_ids": [
+      "9533133",
+      "8887251",
+      "1666",
+      "33969",
+      "9819989"
+    ],
+    "query_content": "When was the company that built the first steam locomotive to carry passengers on a public rail line founded?",
+    "tool_call_index": 0
+  },
+  "query_10_tool_1": {
+    "question_id": 10,
+    "retrieved_ids": [
+      "8261613",
+      "10861915",
+      "3900131",
+      "5182191",
+      "3431581"
+    ],
+    "query_content": "When was the Central Pacific Railroad founded?",
+    "tool_call_index": 1
+  },
+  "query_11_tool_0": {
+    "question_id": 11,
+    "retrieved_ids": [
+      "2785079",
+      "2785086",
+      "9386731",
+      "2785087",
+      "2785090"
+    ],
+    "query_content": "Theranos whistleblowers names",
+    "tool_call_index": 0
+  },
+  "query_12_tool_0": {
+    "question_id": 12,
+    "retrieved_ids": [
+      "3898060",
+      "1027035",
+      "8240777",
+      "7028409",
+      "4284743"
+    ],
+    "query_content": "fastest air-breathing manned aircraft",
+    "tool_call_index": 0
+  },
+  "query_12_tool_1": {
+    "question_id": 12,
+    "retrieved_ids": [
+      "4284724",
+      "4284717",
+      "11088753",
+      "4227788",
+      "10015645"
+    ],
+    "query_content": "SR-71 Blackbird materials composition",
+    "tool_call_index": 1
+  },
+  "query_13_tool_0": {
+    "question_id": 13,
+    "retrieved_ids": [
+      "10901666",
+      "1150554",
+      "4390398",
+      "4969862",
+      "4284718"
+    ],
+    "query_content": "Who built the fastest air-breathing manned aircraft?",
+    "tool_call_index": 0
+  },
+  "query_14_tool_0": {
+    "question_id": 14,
+    "retrieved_ids": [
+      "4267535",
+      "6450955",
+      "10794385",
+      "6450957",
+      "10030795"
+    ],
+    "query_content": "author of The Population Bomb",
+    "tool_call_index": 0
+  },
+  "query_15_tool_0": {
+    "question_id": 15,
+    "retrieved_ids": [
+      "1786380",
+      "1244961",
+      "580409",
+      "11732967",
+      "7322592"
+    ],
+    "query_content": "author of Annabel Lee",
+    "tool_call_index": 0
+  },
+  "query_15_tool_1": {
+    "question_id": 15,
+    "retrieved_ids": [
+      "10557842",
+      "8218926",
+      "1417975",
+      "7565193",
+      "2537027"
+    ],
+    "query_content": "Edgar Allan Poe military service enlistment",
+    "tool_call_index": 1
+  },
+  "query_16_tool_0": {
+    "question_id": 16,
+    "retrieved_ids": [
+      "6109510",
+      "11680218",
+      "9664762",
+      "4986351",
+      "3196500"
+    ],
+    "query_content": "Jonas Salk religious affiliation",
+    "tool_call_index": 0
+  },
+  "query_17_tool_0": {
+    "question_id": 17,
+    "retrieved_ids": [
+      "4241551",
+      "6058807",
+      "6058801",
+      "4241552",
+      "6058802"
+    ],
+    "query_content": "Who founded CNN?",
+    "tool_call_index": 0
+  },
+  "query_17_tool_1": {
+    "question_id": 17,
+    "retrieved_ids": [
+      "4785071",
+      "1044564",
+      "2322014",
+      "10962139",
+      "5284535"
+    ],
+    "query_content": "Ted Turner second wife",
+    "tool_call_index": 1
+  },
+  "query_18_tool_0": {
+    "question_id": 18,
+    "retrieved_ids": [
+      "11886627",
+      "2992591",
+      "5318388",
+      "8542782",
+      "2916650"
+    ],
+    "query_content": "first prime minister of the Russian Empire appointment date",
+    "tool_call_index": 0
+  },
+  "query_18_tool_1": {
+    "question_id": 18,
+    "retrieved_ids": [
+      "6436192",
+      "5318388",
+      "11886627",
+      "9069214",
+      "6436189"
+    ],
+    "query_content": "name and appointment date of the first prime minister of the Russian Empire",
+    "tool_call_index": 1
+  },
+  "query_19_tool_0": {
+    "question_id": 19,
+    "retrieved_ids": [
+      "4776135",
+      "4248488",
+      "4129359",
+      "5003367",
+      "5003365"
+    ],
+    "query_content": "What is the primary male hormone and what is it derived from?",
+    "tool_call_index": 0
+  },
+  "query_20_tool_0": {
+    "question_id": 20,
+    "retrieved_ids": [
+      "12094059",
+      "7575558",
+      "8326281",
+      "3999423",
+      "6351865"
+    ],
+    "query_content": "Which Filipino statesman established a government-in-exile during WWII and was a mayor",
+    "tool_call_index": 0
+  },
+  "query_20_tool_1": {
+    "question_id": 20,
+    "retrieved_ids": [
+      "10402156",
+      "10647290",
+      "6351865",
+      "2357634",
+      "5651987"
+    ],
+    "query_content": "Manuel L. Quezon mayor of which city",
+    "tool_call_index": 1
+  },
+  "query_21_tool_0": {
+    "question_id": 21,
+    "retrieved_ids": [
+      "4267107",
+      "2250711",
+      "10060955",
+      "10854714",
+      "8252992"
+    ],
+    "query_content": "Nobel Prize in Physics 1954 winners",
+    "tool_call_index": 0
+  },
+  "query_21_tool_1": {
+    "question_id": 21,
+    "retrieved_ids": [
+      "4288476",
+      "7782154",
+      "10605074",
+      "6440042",
+      "4288491"
+    ],
+    "query_content": "1954 Nobel Prize in Physics winners Max Born co-recipient",
+    "tool_call_index": 1
+  },
+  "query_21_tool_2": {
+    "question_id": 21,
+    "retrieved_ids": [
+      "6440042",
+      "7921360",
+      "8832328",
+      "10426216",
+      "773484"
+    ],
+    "query_content": "Walther Bothe birthplace",
+    "tool_call_index": 2
+  },
+  "query_21_tool_3": {
+    "question_id": 21,
+    "retrieved_ids": [
+      "6440042",
+      "8832328",
+      "7921360",
+      "2449731",
+      "7313727"
+    ],
+    "query_content": "Walther Bothe birthplace Germany",
+    "tool_call_index": 3
+  },
+  "query_22_tool_0": {
+    "question_id": 22,
+    "retrieved_ids": [
+      "4267107",
+      "11675804",
+      "2250711",
+      "10854714",
+      "3650539"
+    ],
+    "query_content": "Nobel Prize in Physics 1954 laureates",
+    "tool_call_index": 0
+  },
+  "query_22_tool_1": {
+    "question_id": 22,
+    "retrieved_ids": [
+      "4288476",
+      "7782154",
+      "10605074",
+      "6440042",
+      "4288491"
+    ],
+    "query_content": "Who shared the Nobel Prize in Physics 1954 with Max Born?",
+    "tool_call_index": 1
+  },
+  "query_23_tool_0": {
+    "question_id": 23,
+    "retrieved_ids": [
+      "9480191",
+      "8255868",
+      "928813",
+      "11413752",
+      "10944104"
+    ],
+    "query_content": "Plotonium discovery university founding date",
+    "tool_call_index": 0
+  },
+  "query_23_tool_1": {
+    "question_id": 23,
+    "retrieved_ids": [
+      "4410000",
+      "9756155",
+      "4151243",
+      "520237",
+      "4220173"
+    ],
+    "query_content": "Plutonium discovery university founding date",
+    "tool_call_index": 1
+  },
+  "query_23_tool_2": {
+    "question_id": 23,
+    "retrieved_ids": [
+      "8826581",
+      "4783608",
+      "4783609",
+      "8246293",
+      "8395541"
+    ],
+    "query_content": "University of California, Berkeley founding date",
+    "tool_call_index": 2
+  },
+  "query_24_tool_0": {
+    "question_id": 24,
+    "retrieved_ids": [
+      "7267037",
+      "5012099",
+      "3751525",
+      "10047416",
+      "1730785"
+    ],
+    "query_content": "Great Sphinx of Giza main mineral composition",
+    "tool_call_index": 0
+  },
+  "query_25_tool_0": {
+    "question_id": 25,
+    "retrieved_ids": [
+      "3438614",
+      "3817130",
+      "3438617",
+      "10075556",
+      "3834877"
+    ],
+    "query_content": "Leofric, husband of Lady Godiva Earl of which kingdom",
+    "tool_call_index": 0
+  },
+  "query_26_tool_0": {
+    "question_id": 26,
+    "retrieved_ids": [
+      "11409435",
+      "9262898",
+      "4239791",
+      "7063554",
+      "1192296"
+    ],
+    "query_content": "physical force used by machines to extract honey from honeycombs",
+    "tool_call_index": 0
+  },
+  "query_27_tool_0": {
+    "question_id": 27,
+    "retrieved_ids": [
+      "925876",
+      "4802259",
+      "6612210",
+      "981363",
+      "938827"
+    ],
+    "query_content": "top level domain military",
+    "tool_call_index": 0
+  },
+  "query_28_tool_0": {
+    "question_id": 28,
+    "retrieved_ids": [
+      "10502882",
+      "10484305",
+      "9986679",
+      "7384821",
+      "885738"
+    ],
+    "query_content": "government department where the internet originated founded year",
+    "tool_call_index": 0
+  },
+  "query_28_tool_1": {
+    "question_id": 28,
+    "retrieved_ids": [
+      "10550177",
+      "4804530",
+      "4550314",
+      "1012006",
+      "4875847"
+    ],
+    "query_content": "year United States Department of Defense founded",
+    "tool_call_index": 1
+  },
+  "query_29_tool_0": {
+    "question_id": 29,
+    "retrieved_ids": [
+      "11219040",
+      "10895635",
+      "11471725",
+      "7598677",
+      "104364"
+    ],
+    "query_content": "Harrison Ford licensed profession",
+    "tool_call_index": 0
+  },
+  "query_29_tool_1": {
+    "question_id": 29,
+    "retrieved_ids": [
+      "1053746",
+      "11219040",
+      "10895649",
+      "11471725",
+      "10895635"
+    ],
+    "query_content": "Harrison Ford licensed pilot",
+    "tool_call_index": 1
+  },
+  "query_30_tool_0": {
+    "question_id": 30,
+    "retrieved_ids": [
+      "10893756",
+      "2880877",
+      "10893757",
+      "6154955",
+      "5148321"
+    ],
+    "query_content": "Who is the Hubble Space Telescope named after?",
+    "tool_call_index": 0
+  },
+  "query_30_tool_1": {
+    "question_id": 30,
+    "retrieved_ids": [
+      "8222374",
+      "8222376",
+      "7161088",
+      "5306851",
+      "2024230"
+    ],
+    "query_content": "When was Edwin Hubble born?",
+    "tool_call_index": 1
+  },
+  "query_31_tool_0": {
+    "question_id": 31,
+    "retrieved_ids": [
+      "4733498",
+      "4733521",
+      "4733499",
+      "10916949",
+      "4762866"
+    ],
+    "query_content": "Who gave the Checkers speech",
+    "tool_call_index": 0
+  },
+  "query_31_tool_1": {
+    "question_id": 31,
+    "retrieved_ids": [
+      "4667908",
+      "4090721",
+      "5084359",
+      "4762854",
+      "4762856"
+    ],
+    "query_content": "When did Richard Nixon die",
+    "tool_call_index": 1
+  },
+  "query_32_tool_0": {
+    "question_id": 32,
+    "retrieved_ids": [
+      "904848",
+      "904862",
+      "878899",
+      "904851",
+      "7316351"
+    ],
+    "query_content": "who formulated the hard problem of consciousness",
+    "tool_call_index": 0
+  },
+  "query_32_tool_1": {
+    "question_id": 32,
+    "retrieved_ids": [
+      "8313155",
+      "8558108",
+      "4353371",
+      "1716168",
+      "1130351"
+    ],
+    "query_content": "When was David Chalmers born",
+    "tool_call_index": 1
+  },
+  "query_32_tool_2": {
+    "question_id": 32,
+    "retrieved_ids": [
+      "10647757",
+      "8313155",
+      "8408481",
+      "5573702",
+      "416485"
+    ],
+    "query_content": "David Chalmers philosopher birth date",
+    "tool_call_index": 2
+  },
+  "query_33_tool_0": {
+    "question_id": 33,
+    "retrieved_ids": [
+      "8262159",
+      "10796089",
+      "11352891",
+      "8230895",
+      "6905316"
+    ],
+    "query_content": "second largest state in the US by area",
+    "tool_call_index": 0
+  },
+  "query_34_tool_0": {
+    "question_id": 34,
+    "retrieved_ids": [
+      "1554073",
+      "5974956",
+      "6413755",
+      "3456569",
+      "11236821"
+    ],
+    "query_content": "top 5 fastest birds by airspeed in level flight",
+    "tool_call_index": 0
+  },
+  "query_34_tool_1": {
+    "question_id": 34,
+    "retrieved_ids": [
+      "1554073",
+      "3898060",
+      "5799381",
+      "4270819",
+      "6413755"
+    ],
+    "query_content": "third fastest bird airspeed in level flight",
+    "tool_call_index": 1
+  },
+  "query_34_tool_2": {
+    "question_id": 34,
+    "retrieved_ids": [
+      "1554073",
+      "5974956",
+      "3898060",
+      "3456569",
+      "5799381"
+    ],
+    "query_content": "list of fastest birds by airspeed in level flight including third fastest",
+    "tool_call_index": 2
+  },
+  "query_35_tool_0": {
+    "question_id": 35,
+    "retrieved_ids": [
+      "8212351",
+      "4630287",
+      "8214881",
+      "4630284",
+      "8258831"
+    ],
+    "query_content": "Who is considered the founder of geometry?",
+    "tool_call_index": 0
+  },
+  "query_36_tool_0": {
+    "question_id": 36,
+    "retrieved_ids": [
+      "3480844",
+      "10860877",
+      "3532759",
+      "6777658",
+      "3481695"
+    ],
+    "query_content": "country where yoga originated",
+    "tool_call_index": 0
+  },
+  "query_36_tool_1": {
+    "question_id": 36,
+    "retrieved_ids": [
+      "1304461",
+      "4238530",
+      "10874378",
+      "3883024",
+      "999654"
+    ],
+    "query_content": "capital of India",
+    "tool_call_index": 1
+  },
+  "query_37_tool_0": {
+    "question_id": 37,
+    "retrieved_ids": [
+      "8223163",
+      "11348112",
+      "3685203",
+      "6361813",
+      "646092"
+    ],
+    "query_content": "What is the fourth largest city in Germany by population?",
+    "tool_call_index": 0
+  },
+  "query_37_tool_1": {
+    "question_id": 37,
+    "retrieved_ids": [
+      "3823968",
+      "10838126",
+      "8081040",
+      "8225093",
+      "1009971"
+    ],
+    "query_content": "What was Cologne originally called?",
+    "tool_call_index": 1
+  },
+  "query_38_tool_0": {
+    "question_id": 38,
+    "retrieved_ids": [
+      "853933",
+      "10517349",
+      "10645407",
+      "11905858",
+      "3654077"
+    ],
+    "query_content": "Nirvana studio albums sales ranking and release dates",
+    "tool_call_index": 0
+  },
+  "query_39_tool_0": {
+    "question_id": 39,
+    "retrieved_ids": [
+      "3009774",
+      "4795005",
+      "6363576",
+      "6100095",
+      "4786239"
+    ],
+    "query_content": "founder of psychoanalysis",
+    "tool_call_index": 0
+  },
+  "query_39_tool_1": {
+    "question_id": 39,
+    "retrieved_ids": [
+      "4795005",
+      "8757478",
+      "11909535",
+      "4795006",
+      "1782758"
+    ],
+    "query_content": "What was Sigmund Freud's father's job?",
+    "tool_call_index": 1
+  },
+  "query_40_tool_0": {
+    "question_id": 40,
+    "retrieved_ids": [
+      "632961",
+      "632960",
+      "6454917",
+      "9075713",
+      "1898670"
+    ],
+    "query_content": "protein content in one boiled egg yolk",
+    "tool_call_index": 0
+  },
+  "query_40_tool_1": {
+    "question_id": 40,
+    "retrieved_ids": [
+      "632961",
+      "1898670",
+      "6454917",
+      "632960",
+      "8770924"
+    ],
+    "query_content": "USDA egg yolk protein content per large yolk",
+    "tool_call_index": 1
+  },
+  "query_40_tool_2": {
+    "question_id": 40,
+    "retrieved_ids": [
+      "632961",
+      "1898670",
+      "10317266",
+      "6454917",
+      "1898680"
+    ],
+    "query_content": "USDA large egg yolk protein grams",
+    "tool_call_index": 2
+  },
+  "query_41_tool_0": {
+    "question_id": 41,
+    "retrieved_ids": [
+      "11276588",
+      "11896371",
+      "4768078",
+      "7063619",
+      "7063350"
+    ],
+    "query_content": "Political party of the U.S. president who signed the Paris Agreement",
+    "tool_call_index": 0
+  },
+  "query_42_tool_0": {
+    "question_id": 42,
+    "retrieved_ids": [
+      "4123903",
+      "8444488",
+      "8444492",
+      "4764955",
+      "8444473"
+    ],
+    "query_content": "most populous city in punjab india",
+    "tool_call_index": 0
+  },
+  "query_42_tool_1": {
+    "question_id": 42,
+    "retrieved_ids": [
+      "4123903",
+      "246530",
+      "10279597",
+      "12103082",
+      "2173966"
+    ],
+    "query_content": "Ludhiana area in square kilometers",
+    "tool_call_index": 1
+  },
+  "query_43_tool_0": {
+    "question_id": 43,
+    "retrieved_ids": [
+      "10960062",
+      "405138",
+      "10914694",
+      "6108272",
+      "11918231"
+    ],
+    "query_content": "second largest volcanic eruption in the 20th century name and death toll",
+    "tool_call_index": 0
+  },
+  "query_44_tool_0": {
+    "question_id": 44,
+    "retrieved_ids": [
+      "2891270",
+      "5629026",
+      "11760577",
+      "4124700",
+      "1634696"
+    ],
+    "query_content": "most intense Atlantic hurricane ever recorded",
+    "tool_call_index": 0
+  },
+  "query_45_tool_0": {
+    "question_id": 45,
+    "retrieved_ids": [
+      "221657",
+      "10037954",
+      "9328909",
+      "2057064",
+      "96537"
+    ],
+    "query_content": "NASA Administrator during Apollo 11 mission",
+    "tool_call_index": 0
+  },
+  "query_46_tool_0": {
+    "question_id": 46,
+    "retrieved_ids": [
+      "9569810",
+      "2611092",
+      "3690009",
+      "10409395",
+      "3690007"
+    ],
+    "query_content": "Who is George Washington's father?",
+    "tool_call_index": 0
+  },
+  "query_47_tool_0": {
+    "question_id": 47,
+    "retrieved_ids": [
+      "9569810",
+      "4902672",
+      "4903010",
+      "6491114",
+      "3690009"
+    ],
+    "query_content": "Who was the father of George Washington?",
+    "tool_call_index": 0
+  },
+  "query_47_tool_1": {
+    "question_id": 47,
+    "retrieved_ids": [
+      "10409395",
+      "10409397",
+      "10384301",
+      "4893033",
+      "10409343"
+    ],
+    "query_content": "Who was the mother of Augustine Washington?",
+    "tool_call_index": 1
+  },
+  "query_48_tool_0": {
+    "question_id": 48,
+    "retrieved_ids": [
+      "3763277",
+      "10051840",
+      "3763280",
+      "10103798",
+      "10103812"
+    ],
+    "query_content": "Who is Barack Obama's father?",
+    "tool_call_index": 0
+  },
+  "query_49_tool_0": {
+    "question_id": 49,
+    "retrieved_ids": [
+      "3763277",
+      "10103798",
+      "7713891",
+      "3763280",
+      "10103815"
+    ],
+    "query_content": "name of the mother of Barack Obama Sr.",
+    "tool_call_index": 0
+  },
+  "query_50_tool_0": {
+    "question_id": 50,
+    "retrieved_ids": [
+      "8229215",
+      "1072610",
+      "8229216",
+      "6944090",
+      "9581612"
+    ],
+    "query_content": "Fiorello H. La Guardia birth date",
+    "tool_call_index": 0
+  },
+  "query_50_tool_1": {
+    "question_id": 50,
+    "retrieved_ids": [
+      "8229215",
+      "1639906",
+      "11093411",
+      "117918",
+      "8113415"
+    ],
+    "query_content": "Mayor of New York City in 1882",
+    "tool_call_index": 1
+  },
+  "query_51_tool_0": {
+    "question_id": 51,
+    "retrieved_ids": [
+      "4777141",
+      "4777145",
+      "4777132",
+      "4179076",
+      "10876573"
+    ],
+    "query_content": "When was superconductivity discovered?",
+    "tool_call_index": 0
+  },
+  "query_51_tool_1": {
+    "question_id": 51,
+    "retrieved_ids": [
+      "8268989",
+      "9965788",
+      "10551492",
+      "11640702",
+      "4969370"
+    ],
+    "query_content": "Who was the U.S. president in 1911?",
+    "tool_call_index": 1
+  },
+  "query_52_tool_0": {
+    "question_id": 52,
+    "retrieved_ids": [
+      "6799388",
+      "4708426",
+      "10458710",
+      "8578990",
+      "9014437"
+    ],
+    "query_content": "Russ Hanneman based on",
+    "tool_call_index": 0
+  },
+  "query_53_tool_0": {
+    "question_id": 53,
+    "retrieved_ids": [
+      "1026275",
+      "2601199",
+      "11543283",
+      "10702142",
+      "5834089"
+    ],
+    "query_content": "world's largest coffeehouse chain by number of locations",
+    "tool_call_index": 0
+  },
+  "query_54_tool_0": {
+    "question_id": 54,
+    "retrieved_ids": [
+      "5515405",
+      "6530476",
+      "6941361",
+      "6776521",
+      "8932012"
+    ],
+    "query_content": "highest grossing film of all time director",
+    "tool_call_index": 0
+  },
+  "query_54_tool_1": {
+    "question_id": 54,
+    "retrieved_ids": [
+      "841187",
+      "6861659",
+      "3683207",
+      "6092553",
+      "7480159"
+    ],
+    "query_content": "who directed avatar",
+    "tool_call_index": 1
+  },
+  "query_55_tool_0": {
+    "question_id": 55,
+    "retrieved_ids": [
+      "10482191",
+      "682720",
+      "2300391",
+      "8033634",
+      "6076947"
+    ],
+    "query_content": "longest bridge in the world and its opening date",
+    "tool_call_index": 0
+  },
+  "query_56_tool_0": {
+    "question_id": 56,
+    "retrieved_ids": [
+      "9270937",
+      "11376624",
+      "648289",
+      "8260726",
+      "5345637"
+    ],
+    "query_content": "largest pharmaceutical settlement company",
+    "tool_call_index": 0
+  },
+  "query_57_tool_0": {
+    "question_id": 57,
+    "retrieved_ids": [
+      "5066782",
+      "4767108",
+      "3705965",
+      "2083410",
+      "3920902"
+    ],
+    "query_content": "tallest self-supporting tower completion year",
+    "tool_call_index": 0
+  },
+  "query_58_tool_0": {
+    "question_id": 58,
+    "retrieved_ids": [
+      "652335",
+      "3479996",
+      "5066782",
+      "10602239",
+      "3131347"
+    ],
+    "query_content": "tallest fixed steel structure name and completion year",
+    "tool_call_index": 0
+  },
+  "query_59_tool_0": {
+    "question_id": 59,
+    "retrieved_ids": [
+      "8780404",
+      "8780406",
+      "4295426",
+      "8780405",
+      "3131347"
+    ],
+    "query_content": "tallest lattice tower completion year",
+    "tool_call_index": 0
+  },
+  "query_59_tool_1": {
+    "question_id": 59,
+    "retrieved_ids": [
+      "8708289",
+      "6399998",
+      "8584004",
+      "8708290",
+      "6966051"
+    ],
+    "query_content": "Tokyo Skytree completion year",
+    "tool_call_index": 1
+  },
+  "query_60_tool_0": {
+    "question_id": 60,
+    "retrieved_ids": [
+      "8780404",
+      "7742096",
+      "4295426",
+      "8780405",
+      "3705965"
+    ],
+    "query_content": "tallest wooden lattice tower completion year",
+    "tool_call_index": 0
+  },
+  "query_60_tool_1": {
+    "question_id": 60,
+    "retrieved_ids": [
+      "8780404",
+      "7742096",
+      "3754427",
+      "2478849",
+      "6016052"
+    ],
+    "query_content": "current tallest wooden lattice tower completion year",
+    "tool_call_index": 1
+  },
+  "query_61_tool_0": {
+    "question_id": 61,
+    "retrieved_ids": [
+      "3034561",
+      "6392506",
+      "3342680",
+      "11508587",
+      "3329229"
+    ],
+    "query_content": "second tallest statue in the world",
+    "tool_call_index": 0
+  },
+  "query_62_tool_0": {
+    "question_id": 62,
+    "retrieved_ids": [
+      "1035400",
+      "1035368",
+      "3715699",
+      "1035372",
+      "2658023"
+    ],
+    "query_content": "name and completion year of the tallest ferris wheel in the world",
+    "tool_call_index": 0
+  },
+  "query_63_tool_0": {
+    "question_id": 63,
+    "retrieved_ids": [
+      "457520",
+      "2872477",
+      "6282393",
+      "919587",
+      "3639154"
+    ],
+    "query_content": "name of the tallest lighthouse",
+    "tool_call_index": 0
+  },
+  "query_64_tool_0": {
+    "question_id": 64,
+    "retrieved_ids": [
+      "512395",
+      "3171059",
+      "11950457",
+      "1233850",
+      "4039418"
+    ],
+    "query_content": "world's largest desalination plant country",
+    "tool_call_index": 0
+  },
+  "query_65_tool_0": {
+    "question_id": 65,
+    "retrieved_ids": [
+      "4238539",
+      "10874378",
+      "10647290",
+      "8260179",
+      "3663120"
+    ],
+    "query_content": "most populous national capital city",
+    "tool_call_index": 0
+  },
+  "query_65_tool_1": {
+    "question_id": 65,
+    "retrieved_ids": [
+      "6427780",
+      "4790424",
+      "3663056",
+      "1706184",
+      "923441"
+    ],
+    "query_content": "founding year of Mexico City",
+    "tool_call_index": 1
+  },
+  "query_66_tool_0": {
+    "question_id": 66,
+    "retrieved_ids": [
+      "8228722",
+      "4779148",
+      "8215599",
+      "11378607",
+      "3682738"
+    ],
+    "query_content": "third largest river by discharge in the world name",
+    "tool_call_index": 0
+  },
+  "query_67_tool_0": {
+    "question_id": 67,
+    "retrieved_ids": [
+      "10659251",
+      "10867907",
+      "10856463",
+      "8772661",
+      "11333438"
+    ],
+    "query_content": "second largest island in the world by area highest elevation",
+    "tool_call_index": 0
+  },
+  "query_68_tool_0": {
+    "question_id": 68,
+    "retrieved_ids": [
+      "11890140",
+      "4615026",
+      "8394056",
+      "4285296",
+      "11378607"
+    ],
+    "query_content": "list of deepest rivers in the world by depth",
+    "tool_call_index": 0
+  },
+  "query_68_tool_1": {
+    "question_id": 68,
+    "retrieved_ids": [
+      "8394056",
+      "11890140",
+      "3634681",
+      "855537",
+      "10522448"
+    ],
+    "query_content": "list of rivers by maximum depth",
+    "tool_call_index": 1
+  },
+  "query_68_tool_2": {
+    "question_id": 68,
+    "retrieved_ids": [
+      "4285296",
+      "3657860",
+      "11378607",
+      "11890140",
+      "3657750"
+    ],
+    "query_content": "world's deepest rivers and their lengths",
+    "tool_call_index": 2
+  },
+  "query_69_tool_0": {
+    "question_id": 69,
+    "retrieved_ids": [
+      "11078107",
+      "1870884",
+      "4226688",
+      "1001785",
+      "10535571"
+    ],
+    "query_content": "third largest stadium in the world",
+    "tool_call_index": 0
+  },
+  "query_70_tool_0": {
+    "question_id": 70,
+    "retrieved_ids": [
+      "11880299",
+      "8226366",
+      "1003495",
+      "10549497",
+      "8226368"
+    ],
+    "query_content": "largest aircraft carrier in the world name",
+    "tool_call_index": 0
+  },
+  "query_71_tool_0": {
+    "question_id": 71,
+    "retrieved_ids": [
+      "5192041",
+      "10809593",
+      "4236735",
+      "9951577",
+      "7950396"
+    ],
+    "query_content": "oldest cat ever recorded with the Cat of the Year award",
+    "tool_call_index": 0
+  },
+  "query_72_tool_0": {
+    "question_id": 72,
+    "retrieved_ids": [
+      "885448",
+      "4617057",
+      "3959064",
+      "8624518",
+      "6865897"
+    ],
+    "query_content": "third largest coffee exporting country",
+    "tool_call_index": 0
+  },
+  "query_72_tool_1": {
+    "question_id": 72,
+    "retrieved_ids": [
+      "3633708",
+      "3660597",
+      "7178405",
+      "2723357",
+      "8425766"
+    ],
+    "query_content": "year Indonesia founded",
+    "tool_call_index": 1
+  },
+  "query_73_tool_0": {
+    "question_id": 73,
+    "retrieved_ids": [
+      "10031026",
+      "10417920",
+      "8871105",
+      "906041",
+      "10031027"
+    ],
+    "query_content": "commander of the first spacewalk mission",
+    "tool_call_index": 0
+  },
+  "query_73_tool_1": {
+    "question_id": 73,
+    "retrieved_ids": [
+      "10030879",
+      "864373",
+      "10939561",
+      "906571",
+      "1029344"
+    ],
+    "query_content": "commander of STS-86 mission",
+    "tool_call_index": 1
+  },
+  "query_74_tool_0": {
+    "question_id": 74,
+    "retrieved_ids": [
+      "1877106",
+      "1832138",
+      "1877105",
+      "3463622",
+      "11175847"
+    ],
+    "query_content": "longest reigning British monarch",
+    "tool_call_index": 0
+  },
+  "query_75_tool_0": {
+    "question_id": 75,
+    "retrieved_ids": [
+      "505648",
+      "10839926",
+      "9987186",
+      "8986031",
+      "10839923"
+    ],
+    "query_content": "In 2016, who hosted the longest running talk show?",
+    "tool_call_index": 0
+  },
+  "query_76_tool_0": {
+    "question_id": 76,
+    "retrieved_ids": [
+      "4447796",
+      "3427631",
+      "4855357",
+      "11403922",
+      "10916311"
+    ],
+    "query_content": "longest running American game show",
+    "tool_call_index": 0
+  },
+  "query_77_tool_0": {
+    "question_id": 77,
+    "retrieved_ids": [
+      "11919574",
+      "10063124",
+      "4741900",
+      "5279960",
+      "3678051"
+    ],
+    "query_content": "longest running show in Broadway history",
+    "tool_call_index": 0
+  },
+  "query_77_tool_1": {
+    "question_id": 77,
+    "retrieved_ids": [
+      "1052018",
+      "8183863",
+      "11746624",
+      "11746713",
+      "4512701"
+    ],
+    "query_content": "author of the novel The Phantom of the Opera",
+    "tool_call_index": 1
+  },
+  "query_78_tool_0": {
+    "question_id": 78,
+    "retrieved_ids": [
+      "9989001",
+      "262336",
+      "11742102",
+      "7671845",
+      "6974707"
+    ],
+    "query_content": "Which cruise line is the only one that flies the American flag?",
+    "tool_call_index": 0
+  },
+  "query_79_tool_0": {
+    "question_id": 79,
+    "retrieved_ids": [
+      "5368726",
+      "9022456",
+      "1649935",
+      "7995296",
+      "11976932"
+    ],
+    "query_content": "list of longest road tunnels in the world by length",
+    "tool_call_index": 0
+  },
+  "query_79_tool_1": {
+    "question_id": 79,
+    "retrieved_ids": [
+      "10565010",
+      "11327472",
+      "4536425",
+      "12049692",
+      "11976932"
+    ],
+    "query_content": "Yamate Tunnel construction start year",
+    "tool_call_index": 1
+  },
+  "query_80_tool_0": {
+    "question_id": 80,
+    "retrieved_ids": [
+      "1967730",
+      "10797043",
+      "2272502",
+      "3676912",
+      "3266679"
+    ],
+    "query_content": "list of oldest surviving universities by founding date",
+    "tool_call_index": 0
+  },
+  "query_80_tool_1": {
+    "question_id": 80,
+    "retrieved_ids": [
+      "979518",
+      "6590299",
+      "3569827",
+      "8672835",
+      "5027828"
+    ],
+    "query_content": "official color of the University of Paris",
+    "tool_call_index": 1
+  },
+  "query_80_tool_2": {
+    "question_id": 80,
+    "retrieved_ids": [
+      "979518",
+      "6590299",
+      "3569827",
+      "8672835",
+      "5027828"
+    ],
+    "query_content": "official color of the University of Paris",
+    "tool_call_index": 2
+  },
+  "query_81_tool_0": {
+    "question_id": 81,
+    "retrieved_ids": [
+      "10113121",
+      "4280919",
+      "9881717",
+      "4754167",
+      "3914780"
+    ],
+    "query_content": "longest reigning Roman emperor",
+    "tool_call_index": 0
+  },
+  "query_82_tool_0": {
+    "question_id": 82,
+    "retrieved_ids": [
+      "10113121",
+      "8202321",
+      "9770672",
+      "10820870",
+      "10011238"
+    ],
+    "query_content": "roman emperor who declared war on the sea",
+    "tool_call_index": 0
+  },
+  "query_82_tool_1": {
+    "question_id": 82,
+    "retrieved_ids": [
+      "8241670",
+      "10119070",
+      "8241677",
+      "4795605",
+      "11568435"
+    ],
+    "query_content": "roman emperor caligula declared war on the sea",
+    "tool_call_index": 1
+  },
+  "query_83_tool_0": {
+    "question_id": 83,
+    "retrieved_ids": [
+      "10061413",
+      "4792184",
+      "9777828",
+      "2846288",
+      "1191492"
+    ],
+    "query_content": "longest running video game franchise producer",
+    "tool_call_index": 0
+  },
+  "query_84_tool_0": {
+    "question_id": 84,
+    "retrieved_ids": [
+      "4795005",
+      "9429068",
+      "11452669",
+      "1782758",
+      "4412475"
+    ],
+    "query_content": "Sigmund Freud father",
+    "tool_call_index": 0
+  },
+  "query_85_tool_0": {
+    "question_id": 85,
+    "retrieved_ids": [
+      "8262998",
+      "8262999",
+      "8871033",
+      "4770846",
+      "8228855"
+    ],
+    "query_content": "father of empiricism",
+    "tool_call_index": 0
+  },
+  "query_85_tool_1": {
+    "question_id": 85,
+    "retrieved_ids": [
+      "8228855",
+      "6881468",
+      "3052473",
+      "11890876",
+      "4277927"
+    ],
+    "query_content": "Francis Bacon's father",
+    "tool_call_index": 1
+  },
+  "query_86_tool_0": {
+    "question_id": 86,
+    "retrieved_ids": [
+      "11315867",
+      "641206",
+      "3666005",
+      "6761063",
+      "4513850"
+    ],
+    "query_content": "father of observational astronomy",
+    "tool_call_index": 0
+  },
+  "query_87_tool_0": {
+    "question_id": 87,
+    "retrieved_ids": [
+      "9993899",
+      "11044283",
+      "10507572",
+      "10046653",
+      "667962"
+    ],
+    "query_content": "Who is considered the father of modern Hebrew?",
+    "tool_call_index": 0
+  },
+  "query_88_tool_0": {
+    "question_id": 88,
+    "retrieved_ids": [
+      "6461882",
+      "10908648",
+      "7821787",
+      "6074264",
+      "4832833"
+    ],
+    "query_content": "father of modern experimental psychology",
+    "tool_call_index": 0
+  },
+  "query_89_tool_0": {
+    "question_id": 89,
+    "retrieved_ids": [
+      "7177656",
+      "2235084",
+      "8101076",
+      "2007037",
+      "4457519"
+    ],
+    "query_content": "originator of cybernetics",
+    "tool_call_index": 0
+  },
+  "query_89_tool_1": {
+    "question_id": 89,
+    "retrieved_ids": [
+      "4240609",
+      "3948155",
+      "4240614",
+      "4240612",
+      "11341315"
+    ],
+    "query_content": "Norbert Wiener's father",
+    "tool_call_index": 1
+  },
+  "query_90_tool_0": {
+    "question_id": 90,
+    "retrieved_ids": [
+      "10897831",
+      "10874676",
+      "4992871",
+      "10901809",
+      "3410427"
+    ],
+    "query_content": "father of the hydrogen bomb",
+    "tool_call_index": 0
+  },
+  "query_90_tool_1": {
+    "question_id": 90,
+    "retrieved_ids": [
+      "10874676",
+      "10874677",
+      "3447104",
+      "6083673",
+      "8024584"
+    ],
+    "query_content": "Edward Teller's father",
+    "tool_call_index": 1
+  },
+  "query_91_tool_0": {
+    "question_id": 91,
+    "retrieved_ids": [
+      "4800270",
+      "10199587",
+      "8932282",
+      "8251279",
+      "5663384"
+    ],
+    "query_content": "father of computer science",
+    "tool_call_index": 0
+  },
+  "query_91_tool_1": {
+    "question_id": 91,
+    "retrieved_ids": [
+      "8251279",
+      "12114101",
+      "8251281",
+      "12060755",
+      "7742625"
+    ],
+    "query_content": "Alan Turing's father",
+    "tool_call_index": 1
+  },
+  "query_92_tool_0": {
+    "question_id": 92,
+    "retrieved_ids": [
+      "8194297",
+      "5540312",
+      "1386052",
+      "3837692",
+      "5234711"
+    ],
+    "query_content": "John B. Watson father",
+    "tool_call_index": 0
+  },
+  "query_93_tool_0": {
+    "question_id": 93,
+    "retrieved_ids": [
+      "4788996",
+      "4273061",
+      "10899520",
+      "10672333",
+      "8262592"
+    ],
+    "query_content": "founder of modern human anatomy",
+    "tool_call_index": 0
+  },
+  "query_94_tool_0": {
+    "question_id": 94,
+    "retrieved_ids": [
+      "6473388",
+      "10839056",
+      "9002047",
+      "8201574",
+      "4879652"
+    ],
+    "query_content": "Who was the last surviving Father of Confederation in Canada?",
+    "tool_call_index": 0
+  },
+  "query_95_tool_0": {
+    "question_id": 95,
+    "retrieved_ids": [
+      "10897850",
+      "31794",
+      "4653286",
+      "8917849",
+      "1179067"
+    ],
+    "query_content": "Who said 'Now, I am become Death, the destroyer of worlds.'?",
+    "tool_call_index": 0
+  },
+  "query_95_tool_1": {
+    "question_id": 95,
+    "retrieved_ids": [
+      "10897831",
+      "2485535",
+      "5286585",
+      "123571",
+      "2081994"
+    ],
+    "query_content": "J. Robert Oppenheimer date of birth",
+    "tool_call_index": 1
+  },
+  "query_96_tool_0": {
+    "question_id": 96,
+    "retrieved_ids": [
+      "3668325",
+      "271135",
+      "8664154",
+      "4489304",
+      "9565021"
+    ],
+    "query_content": "father of information theory",
+    "tool_call_index": 0
+  },
+  "query_97_tool_0": {
+    "question_id": 97,
+    "retrieved_ids": [
+      "10453360",
+      "4843955",
+      "10453361",
+      "134768",
+      "3423902"
+    ],
+    "query_content": "Who delivered the Quit India speech",
+    "tool_call_index": 0
+  },
+  "query_97_tool_1": {
+    "question_id": 97,
+    "retrieved_ids": [
+      "3643297",
+      "5765640",
+      "1105618",
+      "3643295",
+      "4009446"
+    ],
+    "query_content": "Mahatma Gandhi date",
+    "tool_call_index": 1
+  },
+  "query_98_tool_0": {
+    "question_id": 98,
+    "retrieved_ids": [
+      "939775",
+      "4023072",
+      "8242842",
+      "221062",
+      "7163738"
+    ],
+    "query_content": "Dwight D. Eisenhower death date",
+    "tool_call_index": 0
+  },
+  "query_99_tool_0": {
+    "question_id": 99,
+    "retrieved_ids": [
+      "5337473",
+      "5859078",
+      "2945252",
+      "8563960",
+      "4063929"
+    ],
+    "query_content": "president who said Tear Down This Wall",
+    "tool_call_index": 0
+  },
+  "query_99_tool_1": {
+    "question_id": 99,
+    "retrieved_ids": [
+      "4789878",
+      "4789867",
+      "4058809",
+      "4789914",
+      "903184"
+    ],
+    "query_content": "When did Ronald Reagan die?",
+    "tool_call_index": 1
+  },
+  "query_100_tool_0": {
+    "question_id": 100,
+    "retrieved_ids": [
+      "3573934",
+      "5587475",
+      "5159573",
+      "8233472",
+      "8532710"
+    ],
+    "query_content": "longest railway tunnel in the world",
+    "tool_call_index": 0
+  },
+  "query_101_tool_0": {
+    "question_id": 101,
+    "retrieved_ids": [
+      "558670",
+      "8238463",
+      "8238452",
+      "8238451",
+      "8238460"
+    ],
+    "query_content": "Who said 'Cogito, ergo sum.' and when did they die?",
+    "tool_call_index": 0
+  },
+  "query_101_tool_1": {
+    "question_id": 101,
+    "retrieved_ids": [
+      "4763254",
+      "4763256",
+      "5010431",
+      "3666006",
+      "3947262"
+    ],
+    "query_content": "When did René Descartes die?",
+    "tool_call_index": 1
+  },
+  "query_102_tool_0": {
+    "question_id": 102,
+    "retrieved_ids": [
+      "3682371",
+      "3682392",
+      "816939",
+      "4215240",
+      "3091283"
+    ],
+    "query_content": "Who delivered the Gettysburg Address?",
+    "tool_call_index": 0
+  },
+  "query_102_tool_1": {
+    "question_id": 102,
+    "retrieved_ids": [
+      "5505631",
+      "8257221",
+      "11381506",
+      "8006492",
+      "11235717"
+    ],
+    "query_content": "When did Abraham Lincoln",
+    "tool_call_index": 1
+  },
+  "query_103_tool_0": {
+    "question_id": 103,
+    "retrieved_ids": [
+      "2393143",
+      "5629011",
+      "8549998",
+      "12023178",
+      "5600461"
+    ],
+    "query_content": "governor of Florida during Hurricane Irma",
+    "tool_call_index": 0
+  },
+  "query_104_tool_0": {
+    "question_id": 104,
+    "retrieved_ids": [
+      "8833154",
+      "9229325",
+      "10501687",
+      "8868893",
+      "5927756"
+    ],
+    "query_content": "2007 Ballon d'Or winner",
+    "tool_call_index": 0
+  },
+  "query_104_tool_1": {
+    "question_id": 104,
+    "retrieved_ids": [
+      "5127975",
+      "2665439",
+      "2558978",
+      "2008891",
+      "1640941"
+    ],
+    "query_content": "Kaká club 2012",
+    "tool_call_index": 1
+  },
+  "query_104_tool_2": {
+    "question_id": 104,
+    "retrieved_ids": [
+      "8748314",
+      "8748302",
+      "2558978",
+      "8748312",
+      "1640941"
+    ],
+    "query_content": "Kaká Real Madrid 2012",
+    "tool_call_index": 2
+  },
+  "query_105_tool_0": {
+    "question_id": 105,
+    "retrieved_ids": [
+      "2423526",
+      "11830044",
+      "1040756",
+      "11830046",
+      "6156215"
+    ],
+    "query_content": "Who won the 2010 FIFA World Cup?",
+    "tool_call_index": 0
+  },
+  "query_105_tool_1": {
+    "question_id": 105,
+    "retrieved_ids": [
+      "4779903",
+      "9064177",
+      "6641287",
+      "885299",
+      "9064192"
+    ],
+    "query_content": "What is the capital city of Spain?",
+    "tool_call_index": 1
+  },
+  "query_106_tool_0": {
+    "question_id": 106,
+    "retrieved_ids": [
+      "3144498",
+      "2678651",
+      "4298703",
+      "2032297",
+      "3144518"
+    ],
+    "query_content": "anime studio that made Sword Art Online",
+    "tool_call_index": 0
+  },
+  "query_106_tool_1": {
+    "question_id": 106,
+    "retrieved_ids": [
+      "8383031",
+      "4222404",
+      "8854168",
+      "10739611",
+      "8225789"
+    ],
+    "query_content": "A-1 Pictures founding year",
+    "tool_call_index": 1
+  },
+  "query_107_tool_0": {
+    "question_id": 107,
+    "retrieved_ids": [
+      "10062226",
+      "11930384",
+      "10918128",
+      "10918114",
+      "10382783"
+    ],
+    "query_content": "longest Chinese dynasty by duration",
+    "tool_call_index": 0
+  },
+  "query_107_tool_1": {
+    "question_id": 107,
+    "retrieved_ids": [
+      "11737077",
+      "6454214",
+      "6454264",
+      "6431594",
+      "11737159"
+    ],
+    "query_content": "first king of the Zhou dynasty",
+    "tool_call_index": 1
+  },
+  "query_108_tool_0": {
+    "question_id": 108,
+    "retrieved_ids": [
+      "6999594",
+      "10926668",
+      "4736199",
+      "4741799",
+      "7371173"
+    ],
+    "query_content": "Who was the last emperor of the dynasty that succeeded the Song dynasty?",
+    "tool_call_index": 0
+  },
+  "query_108_tool_1": {
+    "question_id": 108,
+    "retrieved_ids": [
+      "3977928",
+      "5271910",
+      "742216",
+      "8470592",
+      "11112716"
+    ],
+    "query_content": "Who was the last emperor of the Yuan dynasty?",
+    "tool_call_index": 1
+  },
+  "query_109_tool_0": {
+    "question_id": 109,
+    "retrieved_ids": [
+      "10987071",
+      "6464898",
+      "3605485",
+      "4262741",
+      "4132899"
+    ],
+    "query_content": "oldest California State University",
+    "tool_call_index": 0
+  },
+  "query_109_tool_1": {
+    "question_id": 109,
+    "retrieved_ids": [
+      "10987071",
+      "6464898",
+      "3605485",
+      "4262741",
+      "684833"
+    ],
+    "query_content": "name of the oldest California State University",
+    "tool_call_index": 1
+  },
+  "query_110_tool_0": {
+    "question_id": 110,
+    "retrieved_ids": [
+      "1030603",
+      "10132700",
+      "3974217",
+      "11350616",
+      "7495627"
+    ],
+    "query_content": "Which state is the College of William & Mary located in?",
+    "tool_call_index": 0
+  },
+  "query_110_tool_1": {
+    "question_id": 110,
+    "retrieved_ids": [
+      "2268832",
+      "4629491",
+      "4232992",
+      "3819060",
+      "155053"
+    ],
+    "query_content": "What is the capital of Virginia?",
+    "tool_call_index": 1
+  },
+  "query_111_tool_0": {
+    "question_id": 111,
+    "retrieved_ids": [
+      "4277677",
+      "211445",
+      "2410134",
+      "5010768",
+      "8856393"
+    ],
+    "query_content": "What state is Washington University in St. Louis located in?",
+    "tool_call_index": 0
+  },
+  "query_111_tool_1": {
+    "question_id": 111,
+    "retrieved_ids": [
+      "10374539",
+      "4285907",
+      "3795235",
+      "10374537",
+      "10498509"
+    ],
+    "query_content": "What is the capital of Missouri?",
+    "tool_call_index": 1
+  },
+  "query_112_tool_0": {
+    "question_id": 112,
+    "retrieved_ids": [
+      "3961979",
+      "7420131",
+      "2116794",
+      "224443",
+      "10638263"
+    ],
+    "query_content": "Which U.S. state is Harvard University located in?",
+    "tool_call_index": 0
+  },
+  "query_112_tool_1": {
+    "question_id": 112,
+    "retrieved_ids": [
+      "9898782",
+      "4870848",
+      "7867698",
+      "342239",
+      "7867660"
+    ],
+    "query_content": "What is the capital of Massachusetts?",
+    "tool_call_index": 1
+  },
+  "query_113_tool_0": {
+    "question_id": 113,
+    "retrieved_ids": [
+      "5014356",
+      "8442029",
+      "5014359",
+      "5014358",
+      "5014365"
+    ],
+    "query_content": "Where is the Space Needle located?",
+    "tool_call_index": 0
+  },
+  "query_113_tool_1": {
+    "question_id": 113,
+    "retrieved_ids": [
+      "4225656",
+      "7188300",
+      "11115656",
+      "8090555",
+      "10958575"
+    ],
+    "query_content": "What is the capital of Washington state?",
+    "tool_call_index": 1
+  },
+  "query_114_tool_0": {
+    "question_id": 114,
+    "retrieved_ids": [
+      "2654488",
+      "2654501",
+      "372214",
+      "3370736",
+      "9617825"
+    ],
+    "query_content": "2012 London Olympics women's volleyball gold medalist",
+    "tool_call_index": 0
+  },
+  "query_114_tool_1": {
+    "question_id": 114,
+    "retrieved_ids": [
+      "9617825",
+      "3929502",
+      "9617822",
+      "6749203",
+      "3370736"
+    ],
+    "query_content": "2012 Summer Olympics women's volleyball gold medal winner",
+    "tool_call_index": 1
+  },
+  "query_115_tool_0": {
+    "question_id": 115,
+    "retrieved_ids": [
+      "633697",
+      "4695698",
+      "4148709",
+      "8262150",
+      "7045015"
+    ],
+    "query_content": "What is the easternmost U.S. state?",
+    "tool_call_index": 0
+  },
+  "query_115_tool_1": {
+    "question_id": 115,
+    "retrieved_ids": [
+      "8262144",
+      "211056",
+      "7084100",
+      "8421669",
+      "392578"
+    ],
+    "query_content": "What is the official nickname of Alaska?",
+    "tool_call_index": 1
+  },
+  "query_116_tool_0": {
+    "question_id": 116,
+    "retrieved_ids": [
+      "1003111",
+      "5812482",
+      "1003102",
+      "8824331",
+      "1003112"
+    ],
+    "query_content": "Avocado Capital of the World",
+    "tool_call_index": 0
+  },
+  "query_117_tool_0": {
+    "question_id": 117,
+    "retrieved_ids": [
+      "8262390",
+      "10331908",
+      "283874",
+      "8262394",
+      "3648661"
+    ],
+    "query_content": "Which rocket was used for the Apollo 11 moon landing?",
+    "tool_call_index": 0
+  },
+  "query_118_tool_0": {
+    "question_id": 118,
+    "retrieved_ids": [
+      "3654305",
+      "500581",
+      "500584",
+      "3402037",
+      "3654307"
+    ],
+    "query_content": "Neil Armstrong military service",
+    "tool_call_index": 0
+  },
+  "query_119_tool_0": {
+    "question_id": 119,
+    "retrieved_ids": [
+      "6407238",
+      "11914830",
+      "8183298",
+      "7673210",
+      "7673212"
+    ],
+    "query_content": "Which U.S. state is Mount Rainier located in?",
+    "tool_call_index": 0
+  },
+  "query_119_tool_1": {
+    "question_id": 119,
+    "retrieved_ids": [
+      "7188335",
+      "7188300",
+      "3707763",
+      "7188301",
+      "2426976"
+    ],
+    "query_content": "What is the nickname of Washington state?",
+    "tool_call_index": 1
+  },
+  "query_120_tool_0": {
+    "question_id": 120,
+    "retrieved_ids": [
+      "1196596",
+      "6383022",
+      "11089240",
+      "7379108",
+      "10677351"
+    ],
+    "query_content": "composer of Carol of the Bells",
+    "tool_call_index": 0
+  },
+  "query_120_tool_1": {
+    "question_id": 120,
+    "retrieved_ids": [
+      "7868217",
+      "2724835",
+      "715672",
+      "9529493",
+      "1239662"
+    ],
+    "query_content": "Mykola Leontovych birth date",
+    "tool_call_index": 1
+  },
+  "query_121_tool_0": {
+    "question_id": 121,
+    "retrieved_ids": [
+      "2582150",
+      "2582151",
+      "10456580",
+      "10210825",
+      "3642842"
+    ],
+    "query_content": "Queen Elizabeth Prize for Engineering 2013 winner MIT",
+    "tool_call_index": 0
+  },
+  "query_121_tool_1": {
+    "question_id": 121,
+    "retrieved_ids": [
+      "2582150",
+      "2582151",
+      "10210825",
+      "10456580",
+      "11264729"
+    ],
+    "query_content": "Queen Elizabeth Prize for Engineering 2013 winner",
+    "tool_call_index": 1
+  },
+  "query_121_tool_2": {
+    "question_id": 121,
+    "retrieved_ids": [
+      "2582150",
+      "2582151",
+      "10210825",
+      "10456580",
+      "11264729"
+    ],
+    "query_content": "Queen Elizabeth Prize for Engineering 2013 winner",
+    "tool_call_index": 2
+  },
+  "query_121_tool_3": {
+    "question_id": 121,
+    "retrieved_ids": [
+      "2582150",
+      "2582151",
+      "11264729",
+      "10210825",
+      "10456580"
+    ],
+    "query_content": "2013 Queen Elizabeth Prize for Engineering winner name",
+    "tool_call_index": 3
+  },
+  "query_122_tool_0": {
+    "question_id": 122,
+    "retrieved_ids": [
+      "3896022",
+      "8200154",
+      "8211995",
+      "7653455",
+      "4191509"
+    ],
+    "query_content": "Emperor of Japan during World War I",
+    "tool_call_index": 0
+  },
+  "query_122_tool_1": {
+    "question_id": 122,
+    "retrieved_ids": [
+      "4104570",
+      "11622166",
+      "2613243",
+      "10766685",
+      "8327039"
+    ],
+    "query_content": "Who was the mother of Emperor Taishō of Japan?",
+    "tool_call_index": 1
+  },
+  "query_123_tool_0": {
+    "question_id": 123,
+    "retrieved_ids": [
+      "3638426",
+      "3632462",
+      "3677347",
+      "9175413",
+      "8265734"
+    ],
+    "query_content": "atomic number of hydrogen",
+    "tool_call_index": 0
+  },
+  "query_123_tool_1": {
+    "question_id": 123,
+    "retrieved_ids": [
+      "11901161",
+      "11901162",
+      "3638446",
+      "6850932",
+      "5541381"
+    ],
+    "query_content": "element with atomic number 2",
+    "tool_call_index": 1
+  },
+  "query_124_tool_0": {
+    "question_id": 124,
+    "retrieved_ids": [
+      "9827410",
+      "4643052",
+      "4678179",
+      "6703775",
+      "7644734"
+    ],
+    "query_content": "Fuwa Olympic mascots year",
+    "tool_call_index": 0
+  },
+  "query_124_tool_1": {
+    "question_id": 124,
+    "retrieved_ids": [
+      "4678178",
+      "11839463",
+      "10798180",
+      "1923178",
+      "1892507"
+    ],
+    "query_content": "2008 Beijing Olympics motto",
+    "tool_call_index": 1
+  }
+}

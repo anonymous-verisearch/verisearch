@@ -1,0 +1,6 @@
+gpu_id: "0"
+
+retrieval_method: "/path/to/retriever/e5-base-v2"
+index_path: "/path/to/wikisearch/e5_Flat.index"
+faiss_gpu: False
+corpus_path: "/path/to/wikisearch/corpus.jsonl"
